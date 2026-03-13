@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Мысли под одеялом | Трубецкой об искусстве — Обо мне</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <a href="index.html">Мысли под одеялом | Трубецкой об искусстве</a>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Блог</a>
+        <a href="about.html" class="nav-link active">Обо мне</a>
+        <a href="contacts.html" class="nav-link">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main">
+    <section class="two-columns about-layout">
+      <div class="about-text">
+        <h1>Обо мне</h1>
+        <p>
+          Меня зовут Матвей Трубецкой, я закончил театроведческий факультет ГИТИСа
+          (мастерскую А.В. Бартошевича и В.Ю. Силюнаса).
+        </p>
+        <p>
+          Сейчас учусь в режиссёрской магистратуре ГИТИСа на направлении «Уличный театр».
+        </p>
+      </div>
+      <div class="about-photo">
+        <figure>
+          <img src="/Users/hello/.cursor/projects/Users-hello-Downloads-Cursor/assets/edited-photo__1_-ea2f030b-a6ac-49c7-b1da-955c9fe79e9f.png" alt="Матвей Трубецкой" />
+          <figcaption>Матвей Трубецкой.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Мысли под одеялом | Трубецкой об искусстве</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+

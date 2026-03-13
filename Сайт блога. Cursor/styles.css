@@ -1,0 +1,306 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  background: #ECE3D8;
+  color: #111;
+  font-size: 22px;
+  line-height: 1.7;
+}
+
+h1 {
+  font-size: 2.4rem;
+  line-height: 1.2;
+  margin: 0 0 0.5em;
+}
+
+h2 {
+  font-size: 1.6rem;
+  line-height: 1.3;
+  margin: 1.4em 0 0.4em;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.site-header {
+  border-bottom: 1px solid #e0e0e0;
+  background: #ECE3D8;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+.logo a {
+  font-weight: 600;
+  font-size: 1.4rem;
+  letter-spacing: 0.06em;
+}
+
+.nav {
+  display: flex;
+  gap: 16px;
+}
+
+.nav-link {
+  font-size: 0.9rem;
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+}
+
+.nav-link:hover {
+  border-bottom-color: #000;
+}
+
+.nav-link.active {
+  border-bottom-color: #000;
+}
+
+.main {
+  padding: 32px 0 40px;
+}
+
+.intro h1 {
+  margin-top: 0;
+  margin-bottom: 0.4em;
+}
+
+.two-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  margin-top: 32px;
+}
+
+.about-layout {
+  align-items: flex-start;
+}
+
+.about-photo img {
+  display: block;
+  max-width: 280px;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.about-photo figure {
+  margin: 0;
+}
+
+.about-photo figcaption {
+  margin-top: 8px;
+  font-size: 0.9em;
+  color: #555;
+}
+
+.muted {
+  color: #666;
+}
+
+.posts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.post-card {
+  padding: 16px 18px 18px;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.3);
+  transition: transform 0.15s ease-out, box-shadow 0.15s ease-out, border-color 0.15s ease-out;
+}
+
+.post-title {
+  margin: 0 0 4px;
+}
+
+.post-meta {
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.post-excerpt {
+  margin: 0;
+}
+
+.post-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.post-type {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.post-tags {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.post-tags li::before {
+  content: "#";
+}
+
+.post-tags li {
+  white-space: nowrap;
+  padding: 2px 8px;
+  border-radius: 0;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.post-page-header {
+  margin-bottom: 1.5em;
+}
+
+.post-page-header .post-meta {
+  margin-top: 0.4em;
+}
+
+.post-page-tags {
+  margin-top: 0.6em;
+}
+
+.post-body p {
+  margin: 0 0 1em;
+}
+
+.post-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  border-color: rgba(0, 0, 0, 0.18);
+}
+
+.blog-controls {
+  margin-top: 12px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.blog-search {
+  flex: 1 1 220px;
+  position: relative;
+}
+
+.blog-search input {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  background: rgba(255, 255, 255, 0.4);
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.blog-search input::placeholder {
+  color: #888;
+}
+
+.blog-search input:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.blog-meta-note {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.contacts-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+}
+
+.contacts-list li {
+  margin-bottom: 8px;
+}
+
+.contacts-list .label {
+  font-weight: 500;
+  margin-right: 8px;
+}
+
+.site-footer {
+  border-top: 1px solid #e0e0e0;
+  padding: 16px 0 24px;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+@media (max-width: 640px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .nav {
+    gap: 12px;
+    font-size: 0.9rem;
+  }
+
+  .two-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .posts {
+    grid-template-columns: 1fr;
+  }
+}
+
+.post-page {
+  max-width: 720px;
+  margin: 0 auto;
+}
+

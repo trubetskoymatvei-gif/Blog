@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Мысли под одеялом | Трубецкой об искусстве — Блог</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <a href="index.html">Мысли под одеялом | Трубецкой об искусстве</a>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link active">Блог</a>
+        <a href="about.html" class="nav-link">Обо мне</a>
+        <a href="contacts.html" class="nav-link">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main">
+    <h1>Блог</h1>
+    <p class="muted">Заметки о театре кукол, уличном театре и другом искусстве.</p>
+
+    <section class="blog-controls">
+      <div class="blog-search">
+        <input
+          type="search"
+          id="post-search"
+          placeholder="Поиск по заголовкам и аннотациям"
+          autocomplete="off"
+        >
+      </div>
+      <div class="blog-meta-note">
+        Последние записи сверху.
+      </div>
+    </section>
+
+    <section class="posts">
+      <article class="post-card" data-tags="театр кукол, Невилл Трантер">
+        <h2 class="post-title">
+          <a href="post-babylon.html">Вавилонский тупик</a>
+        </h2>
+        <div class="post-meta-row">
+          <span class="post-type">Рецензия</span>
+          <ul class="post-tags">
+            <li>театр кукол</li>
+            <li>Невилл Трантер</li>
+          </ul>
+        </div>
+        <p class="post-meta">Дата выхода&nbsp;— позже</p>
+        <p class="post-excerpt">
+          Рецензия на кукольный спектакль Невилла Трантера «Вавилон» — несмешной анекдот о Втором Пришествии,
+          Вавилоне и случайном спасении мира.
+        </p>
+      </article>
+
+      <article class="post-card" data-tags="театр кукол, Резо Габриадзе">
+        <h2 class="post-title">
+          <a href="post-volga.html">Песнь последняя, песнь счастливая</a>
+        </h2>
+        <div class="post-meta-row">
+          <span class="post-type">Рецензия</span>
+          <ul class="post-tags">
+            <li>театр кукол</li>
+            <li>Резо Габриадзе</li>
+          </ul>
+        </div>
+        <p class="post-meta">Дата выхода&nbsp;— позже</p>
+        <p class="post-excerpt">
+          Рецензия на спектакль Резо Габриадзе «Песня о Волге».
+        </p>
+      </article>
+
+      <article class="post-card" data-tags="Петрушка, Панч, Полишинель, народный театр">
+        <h2 class="post-title">
+          <a href="post-petrushka-relatives.html">Петрушка, Панч и Полишинель: «родственники»</a>
+        </h2>
+        <div class="post-meta-row">
+          <span class="post-type">Пост</span>
+          <ul class="post-tags">
+            <li>Петрушка</li>
+            <li>Панч</li>
+            <li>Полишинель</li>
+          </ul>
+        </div>
+        <p class="post-meta">27 февраля 2026</p>
+        <p class="post-excerpt">
+          Короткая заметка о «родственниках» Петрушки и о том, как по‑разному устроена встреча героя с женщиной
+          в разных национальных традициях.
+        </p>
+      </article>
+
+      <article class="post-card" data-tags="теория смеха, народная культура, Гамлет, Дон Кихот">
+        <h2 class="post-title">
+          <a href="post-jesters.html">Теория смеха: клоуны и «мудрые дураки»</a>
+        </h2>
+        <div class="post-meta-row">
+          <span class="post-type">Пост</span>
+          <ul class="post-tags">
+            <li>теория смеха</li>
+            <li>Гамлет</li>
+            <li>Дон Кихот</li>
+          </ul>
+        </div>
+        <p class="post-meta">18 февраля 2026</p>
+        <p class="post-excerpt">
+          Про различие «клоуна» и «шута», шутовские функции Дон Кихота и Гамлета — и почему безумие иногда
+          становится защитой речи.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Мысли под одеялом | Трубецкой об искусстве</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const searchInput = document.getElementById('post-search');
+    if (searchInput) {
+      const cards = Array.from(document.querySelectorAll('.post-card'));
+
+      const filter = () => {
+        const q = searchInput.value.trim().toLowerCase();
+        cards.forEach(card => {
+          const text = card.textContent.toLowerCase();
+          const match = !q || text.includes(q);
+          card.style.display = match ? '' : 'none';
+        });
+      };
+
+      searchInput.addEventListener('input', filter);
+    }
+  </script>
+</body>
+</html>
+
